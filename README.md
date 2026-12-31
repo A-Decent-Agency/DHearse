@@ -173,7 +173,7 @@ pickup integration. These are receipt-verified inventory snapshots, not
 guarantees of future stock or live gameplay deployment.
 
 - [ENS site](https://dhearse.decentagency.eth.limo/)
-- [Pages prototype](https://a-decent-agency.github.io/DHearse/)
+- [Pages prototype](https://decentagency.space/DHearse/)
 - [Support / verified checkout](https://thejollylama.github.io/DecentHead/supporter/buy.html?chainId=8453&escrow=0x31b07b83e99A9bdF379bf40225b8A80d3804C89d&listingId=21&priceUSDC=10000000)
 - [Mint and listing evidence](https://github.com/A-Decent-Agency/DHearse/releases/download/v0.1.1/supporter-minted.json)
 - [ENS profile and transaction evidence](https://github.com/A-Decent-Agency/DHearse/releases/download/v0.1.1/dhearse-ens-deployed.json)
@@ -231,7 +231,7 @@ identity. The authorized Ethereum controller separately creates the subname
 and sets its contenthash to the verified site CID, `avatar` to
 `ipfs://SITE_CID/img/avatar.svg`, `header` to
 `ipfs://SITE_CID/img/banner.svg`, and `url` to
-`https://a-decent-agency.github.io/DHearse/`. Verify the records after receipts;
+`https://decentagency.space/DHearse/`. Verify the records after receipts;
 release preparation itself never writes ENS.
 
 The `v0.1.0` preparation is retained as historical, unminted evidence.
